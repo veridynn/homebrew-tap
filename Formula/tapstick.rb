@@ -1,8 +1,8 @@
 class Tapstick < Formula
   desc "Menu bar app that swaps the cursor for a comic pointer that taps on every click"
   homepage "https://github.com/veridynn/tapstick"
-  url "https://github.com/veridynn/tapstick/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "45796171fc809d001ed9980dc433ca77dca97d92639b05643d4703af1a7fe978"
+  url "https://github.com/veridynn/tapstick/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "27f708a7d5ad6753821e61e59ff75fd89a8b0c781834a5e0778833564066a144"
   head "https://github.com/veridynn/tapstick.git", branch: "main"
 
   depends_on macos: :sequoia
