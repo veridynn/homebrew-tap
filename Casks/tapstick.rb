@@ -1,6 +1,6 @@
 cask "tapstick" do
-  version "0.1.0"
-  sha256 "db1a115a6c2711a3a70a1a0c1becf308469fd8ffcfa3df19ab4ab1356dea6ebd"
+  version "0.1.1"
+  sha256 "90b644f4a8ad224528a8ce1393cc0930011434967b585749d95ffdc2159f6f82"
 
   url "https://github.com/veridynn/tapstick/releases/download/v#{version}/Tapstick-#{version}.zip"
   name "Tapstick"
