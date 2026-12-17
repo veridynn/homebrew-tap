@@ -1,6 +1,6 @@
 cask "tapstick" do
-  version "0.1.1"
-  sha256 "90b644f4a8ad224528a8ce1393cc0930011434967b585749d95ffdc2159f6f82"
+  version "0.1.2"
+  sha256 "17081a2a627ea4191a0d5b86729a567a5c8591bafe007707d6405af60ad4a343"
 
   url "https://github.com/veridynn/tapstick/releases/download/v#{version}/Tapstick-#{version}.zip"
   name "Tapstick"
@@ -12,7 +12,10 @@ cask "tapstick" do
 
   app "Tapstick.app"
 
-  zap trash: "~/Library/Preferences/local.tapstick.app.plist"
+  zap trash: [
+    "~/Library/Preferences/com.veridynn.tapstick.plist",
+    "~/Library/Preferences/local.tapstick.app.plist",
+  ]
 
   caveats <<~EOS
     Tapstick is not signed by Apple, so macOS blocks the first launch.
